@@ -192,17 +192,6 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
-                  "name": "Ads Management",
-                  "description": "Meta and Google campaigns built to bring leads, not just clicks, managed end to end.",
-                  "provider": {
-                    "@id": "https://www.dssrivera.com/#business"
-                  }
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
                   "name": "Support & Reporting",
                   "description": "A monthly branded report on what moved, plus ongoing fixes and priority support so the system keeps earning.",
                   "provider": {
@@ -807,6 +796,8 @@
 
   /* responsive for merged content */
   @media (min-width: 901px) and (max-width: 1000px) { .grid, .grid4 { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 1001px) { .grid.grow5 { grid-template-columns: repeat(6,1fr); } .grid.grow5 > .card { grid-column: span 2; } .grid.grow5 > .card:nth-child(4) { grid-column: 2 / span 2; } }
+  @media (min-width: 901px) and (max-width: 1000px) { .grid.grow5 > .card:last-child { grid-column: 1 / -1; } }
   @media (max-width: 900px) {
     .grid, .grid4 { grid-template-columns: 1fr; }
     .about { grid-template-columns: 1fr; gap: 26px; }
@@ -855,7 +846,7 @@
 <!-- ── SERVICE MARQUEE ── -->
 <div class="marquee" aria-hidden="true">
   <div class="mtrack">
-    <span class="mi">CUSTOM AI PLATFORMS</span><span class="ms">&#10022;</span><span class="mi">DUAL-AI ARCHITECTURE</span><span class="ms">&#10022;</span><span class="mi">MULTILINGUAL AI</span><span class="ms">&#10022;</span><span class="mi">GOOGLE BUSINESS PROFILE</span><span class="ms">&#10022;</span><span class="mi">BUSINESS AUTOMATION</span><span class="ms">&#10022;</span><span class="mi">VERTICAL SAAS</span><span class="ms">&#10022;</span><span class="mi">REVIEW AUTOMATION</span><span class="ms">&#10022;</span><span class="mi">EMAIL MARKETING</span><span class="ms">&#10022;</span><span class="mi">SMS MARKETING</span><span class="ms">&#10022;</span><span class="mi">ADS MANAGEMENT</span><span class="ms">&#10022;</span><span class="mi">CUSTOM AI PLATFORMS</span><span class="ms">&#10022;</span><span class="mi">DUAL-AI ARCHITECTURE</span><span class="ms">&#10022;</span><span class="mi">MULTILINGUAL AI</span><span class="ms">&#10022;</span><span class="mi">GOOGLE BUSINESS PROFILE</span><span class="ms">&#10022;</span><span class="mi">BUSINESS AUTOMATION</span><span class="ms">&#10022;</span><span class="mi">VERTICAL SAAS</span><span class="ms">&#10022;</span><span class="mi">REVIEW AUTOMATION</span><span class="ms">&#10022;</span><span class="mi">EMAIL MARKETING</span><span class="ms">&#10022;</span><span class="mi">SMS MARKETING</span><span class="ms">&#10022;</span><span class="mi">ADS MANAGEMENT</span><span class="ms">&#10022;</span>
+    <span class="mi">CUSTOM AI PLATFORMS</span><span class="ms">&#10022;</span><span class="mi">DUAL-AI ARCHITECTURE</span><span class="ms">&#10022;</span><span class="mi">MULTILINGUAL AI</span><span class="ms">&#10022;</span><span class="mi">GOOGLE BUSINESS PROFILE</span><span class="ms">&#10022;</span><span class="mi">BUSINESS AUTOMATION</span><span class="ms">&#10022;</span><span class="mi">VERTICAL SAAS</span><span class="ms">&#10022;</span><span class="mi">REVIEW AUTOMATION</span><span class="ms">&#10022;</span><span class="mi">EMAIL MARKETING</span><span class="ms">&#10022;</span><span class="mi">SMS MARKETING</span><span class="ms">&#10022;</span><span class="mi">CUSTOM AI PLATFORMS</span><span class="ms">&#10022;</span><span class="mi">DUAL-AI ARCHITECTURE</span><span class="ms">&#10022;</span><span class="mi">MULTILINGUAL AI</span><span class="ms">&#10022;</span><span class="mi">GOOGLE BUSINESS PROFILE</span><span class="ms">&#10022;</span><span class="mi">BUSINESS AUTOMATION</span><span class="ms">&#10022;</span><span class="mi">VERTICAL SAAS</span><span class="ms">&#10022;</span><span class="mi">REVIEW AUTOMATION</span><span class="ms">&#10022;</span><span class="mi">EMAIL MARKETING</span><span class="ms">&#10022;</span><span class="mi">SMS MARKETING</span><span class="ms">&#10022;</span>
   </div>
 </div>
 
@@ -913,7 +904,7 @@
   </div>
 
   <div class="ghead reveal"><span class="gh">GROW</span><span class="gs">Marketing &amp; Management · Monthly</span><span class="gl"></span></div>
-  <div class="grid">
+  <div class="grid grow5">
     <article class="card reveal" style="--d:0ms">
       <div class="cardtop"><span class="cicon"><svg viewBox="0 0 24 24" fill="none" stroke="#c8a84b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span><span class="cat">Local SEO</span></div>
       <h3 class="cname">Google Business Profile</h3>
@@ -939,12 +930,6 @@
       <div class="tags"><span class="tag">Reminders</span><span class="tag">Two-Way</span><span class="tag">Compliance</span></div>
     </article>
     <article class="card reveal" style="--d:280ms">
-      <div class="cardtop"><span class="cicon"><svg viewBox="0 0 24 24" fill="none" stroke="#c8a84b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h3l6 4V6l-6 4z"/><path d="M17 8.5a4 4 0 0 1 0 7"/></svg></span><span class="cat">Ads</span></div>
-      <h3 class="cname">Ads Management</h3>
-      <p class="cdesc">Meta and Google campaigns built to bring leads, not just clicks. Creative, targeting, and follow-up managed for you.</p>
-      <div class="tags"><span class="tag">Meta</span><span class="tag">Google</span><span class="tag">Reporting</span></div>
-    </article>
-    <article class="card reveal" style="--d:350ms">
       <div class="cardtop"><span class="cicon"><svg viewBox="0 0 24 24" fill="none" stroke="#c8a84b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.5v5c0 4.3-3 7.5-7 9-4-1.5-7-4.7-7-9v-5z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="cat">Support</span></div>
       <h3 class="cname">Support &amp; Reporting</h3>
       <p class="cdesc">A monthly branded report showing what moved, plus ongoing fixes and priority support so the system keeps earning.</p>
