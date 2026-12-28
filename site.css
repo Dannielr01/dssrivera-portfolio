@@ -1,0 +1,60 @@
+/* Shared by every page: fonts served from this site, menu, focus outline, reduced motion. */
+@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/barlow-latin-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/barlow-latin-500-normal.woff2) format('woff2');}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/barlow-latin-600-normal.woff2) format('woff2');}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/barlow-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/barlow-condensed-latin-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/barlow-condensed-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/barlow-condensed-latin-800-normal.woff2) format('woff2');}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/barlow-condensed-latin-900-normal.woff2) format('woff2');}
+
+html { scroll-padding-top: 84px; }
+
+.sitehead { position: sticky; top: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 10px 48px; background: rgba(8,8,8,.94); border-bottom: 1px solid #242424; }
+.sitehead .wm { font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 900; letter-spacing: 2px; text-transform: uppercase;
+  color: #c8a84b; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.sitehead .wm .r { color: #f0ede8; }
+.sitehead nav { display: flex; align-items: center; gap: 8px; }
+.sitehead nav a { font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+  color: #f0ede8; text-decoration: none; min-height: 44px; padding: 0 12px; display: inline-flex; align-items: center; white-space: nowrap; }
+.sitehead nav a:hover, .sitehead nav a[aria-current] { color: #c8a84b; }
+.sitehead nav a.callnow { border: 1px solid #c8a84b; border-radius: 4px; color: #c8a84b; margin-left: 8px; }
+.sitehead nav a.callnow:hover { background: #c8a84b; color: #080808; }
+@media (max-width: 768px) {
+  .sitehead { padding: 6px 16px 6px 24px; }
+  .sitehead nav { gap: 0; }
+  .sitehead nav a { font-size: 14px; letter-spacing: 1px; padding: 0 8px; }
+  .sitehead nav a.callnow { display: none; }
+}
+@media (max-width: 360px) {
+  .sitehead { padding-left: 14px; padding-right: 6px; gap: 6px; }
+  .sitehead .wm { font-size: 18px; letter-spacing: 1px; }
+  .sitehead nav a { padding: 0 6px; }
+}
+
+.skip { position: absolute; left: -9999px; top: 0; z-index: 10000; background: #c8a84b; color: #080808; padding: 14px 20px; font-weight: 700; }
+.skip:focus { left: 0; }
+
+/* phone and email, written out */
+.reach { background: #151515; border: 1px solid #242424; border-radius: 4px; padding: 32px; }
+.reach dt { font-size: 12px; font-weight: 600; letter-spacing: 1px; color: #9a9a9a; }
+.reach dd { margin: 0 0 20px; font-size: 18px; color: #f0ede8; }
+.reach dd:last-child { margin-bottom: 0; }
+.reach dd a { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(26px, 6vw, 34px); color: #c8a84b; text-decoration: none;
+  min-height: 44px; display: inline-flex; align-items: center; overflow-wrap: anywhere; }
+.reach dd a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.endcta .plainreach { margin-top: 18px; color: #f0ede8; font-size: 17px; }
+.endcta .plainreach a { color: #c8a84b; text-decoration: underline; text-underline-offset: 3px; display: inline-flex; min-height: 44px; align-items: center; }
+
+/* small gray labels: lighter so they pass AA contrast on their background */
+.tag { color: #a3a3a3; }
+.btn-primary, .btn-ghost { min-height: 46px; }
+footer .footer-logo, footer .footer-shop { min-height: 44px; display: inline-flex; align-items: center; }
+
+a:focus-visible, button:focus-visible { outline: 3px solid #e8c96a; outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
