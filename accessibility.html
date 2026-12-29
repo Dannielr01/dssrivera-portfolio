@@ -10,13 +10,18 @@
 <meta property="og:url" content="https://www.dssrivera.com/accessibility"/>
 <meta property="og:title" content="Accessibility Statement · DSS Rivera"/>
 <meta property="og:description" content="The accessibility statement for dssrivera.com: our WCAG 2.1 AA target, the measures in place today, known limitations, and how to report a barrier."/>
-<meta property="og:image" content="https://www.dssrivera.com/danniel-rivera-poster.jpg"/>
+<meta property="og:image" content="https://www.dssrivera.com/share-image.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="DSS Rivera: Building Systems That Scale. dssrivera.com"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Accessibility Statement · DSS Rivera"/>
 <meta name="twitter:description" content="The accessibility statement for dssrivera.com: our WCAG 2.1 AA target, the measures in place today, known limitations, and how to report a barrier."/>
-<meta name="twitter:image" content="https://www.dssrivera.com/danniel-rivera-poster.jpg"/>
+<meta name="twitter:image" content="https://www.dssrivera.com/share-image.png"/>
 <meta name="description" content="The accessibility statement for dssrivera.com: our WCAG 2.1 AA target, the measures in place today, known limitations, and how to report a barrier."/>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <style>
   :root {
     --black:  #080808;
@@ -140,22 +145,29 @@
     footer { justify-content: flex-start; }
   }
 </style>
+<link rel="stylesheet" href="/site.css"/>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="sitehead">
+  <a class="wm" href="/">DSS <span class="r">RIVERA</span></a>
+  <nav aria-label="Main menu">
+    <a href="/services">Services</a>
+    <a href="/#about">About</a>
+    <a href="/#contact">Contact</a>
+    <a class="callnow" href="tel:+19097615311">(909) 761-5311</a>
+  </nav>
+</header>
 
 <div class="wrap">
-  <nav class="nav">
-    <a class="wm" href="/">DSS <span class="r">RIVERA</span></a>
-    <a class="navcta" href="/#contact">Get In Touch</a>
-  </nav>
-
-  <header class="intro">
+  <main id="main">
+  <div class="intro">
     <div class="section-tag">Legal</div>
     <h1>Accessibility <span>Statement</span></h1>
-    <p class="dates">Last updated: August 3, 2026</p>
-  </header>
+    <p class="dates">Last updated: December 28, 2026</p>
+  </div>
 
-  <main class="prose">
+  <div class="prose">
     <p>DSS Rivera is committed to making dssrivera.com usable by the widest possible audience, including people who use assistive technology.</p>
 
     <h2>Our target</h2>
@@ -167,7 +179,9 @@
       <li>Maintaining text contrast that meets Level AA on body and secondary text.</li>
       <li>Sizing navigation links and buttons for touch, at a minimum of 44 pixels.</li>
       <li>Honoring the browser's reduced motion setting, so animations do not play for visitors who ask for less motion.</li>
-      <li>Leaving the browser's built-in keyboard focus indicator in place rather than removing it.</li>
+      <li>Showing a gold outline around the link or button that has keyboard focus.</li>
+      <li>Including a "Skip to content" link at the top of every page for keyboard users.</li>
+      <li>Running automated accessibility tests (axe-core, WCAG 2.1 A and AA rules) on every page, most recently on December 28, 2026.</li>
       <li>Reviewing accessibility as part of our own pre-launch checklist for every site we build, including this one.</li>
     </ul>
 
@@ -176,22 +190,22 @@
       <p>We would rather tell you what is not finished than claim a standard we have not fully verified.</p>
     </div>
     <ul>
-      <li>This Site has not yet had a complete accessibility audit. Automated testing, keyboard-only navigation testing, and screen reader testing are planned and are not yet complete.</li>
-      <li>Custom focus styling has not been added. Keyboard focus currently relies on the browser default indicator, which can be low contrast against a dark background.</li>
+      <li>This Site has not yet had a complete accessibility audit. Full keyboard-only and screen reader testing are planned and are not yet complete. Automated tests catch only some kinds of problems.</li>
       <li>A full review of text alternatives for images on the Site has not yet been completed.</li>
     </ul>
     <p>We update this page as items are resolved, and we change the date at the top when we do.</p>
 
     <h2>Feedback</h2>
-    <p>If you run into an accessibility barrier on this Site, please tell us. Describe the page and the problem and we will respond within five business days and work to resolve it promptly.</p>
+    <p>If you run into an accessibility barrier on this Site, please tell us. Describe the page and the problem and we will respond and work to resolve it.</p>
     <div class="contact-block">
       <a href="mailto:info@dssrivera.com">info@dssrivera.com</a><br/>
-      <a href="tel:19097615311">(909) 761-5311</a>
+      <a href="tel:+19097615311">(909) 761-5311</a>
     </div>
 
     <div class="backrow">
       <a class="btn" href="/">Back to Home</a>
     </div>
+  </div>
   </main>
 </div>
 
